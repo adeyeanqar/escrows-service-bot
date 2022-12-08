@@ -1,3 +1,4 @@
+import utils.session
 from config import *
 import os
 server = Flask(__name__)
